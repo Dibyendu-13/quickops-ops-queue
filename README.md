@@ -104,7 +104,7 @@ The final remaining capacity is one point with Mira. The second run assigns zero
 
 ## Screenshots
 
-- [Desktop queue after the fWhat irst assignment run](screenshots/queue-desktop.png)
+- [Desktop queue after the first assignment run](screenshots/queue-desktop.png)
 - [Mobile queue at 390px](screenshots/queue-mobile.png)
 
 ## Verification results
